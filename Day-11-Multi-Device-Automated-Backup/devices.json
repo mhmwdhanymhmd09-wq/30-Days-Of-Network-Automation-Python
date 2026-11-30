@@ -3,7 +3,7 @@
     "name": "kali-vm-1",
     "host": "192.168.x.x",
     "port": 22,
-    "username": "kali",
+    "username": "your user name",
     "password": "YOUR_PASSWORD_HERE",
     "command": "hostname && ip -br a && ip route"
   },
