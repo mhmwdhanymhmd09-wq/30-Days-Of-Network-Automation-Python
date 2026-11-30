@@ -23,9 +23,9 @@ A structured 30-day journey focusing on building network automation scripts, inf
 | Day | Project Name | Status | Link |
 | :--- | :--- | :---: | :--- |
 | Day 08 | SSH Login Test | Completed | [View](./Day-08-SSH-Login-Test) |
-| Day 09 | Show Command Execution | - | - |
-| Day 10 | Single Device Backup Config | - | - |
-| Day 11 | Multi-Device Automated Backup | - | - |
+| Day 09 | Show Command Execution | Completed | [View](./Day-09-Show-Command-Execution) |
+| Day 10 | Single Device Backup Config | Completed | [View](./Day-10-Single-Device-Backup-Config) |
+| Day 11 | Multi-Device Automated Backup | Completed | [View](./Day-11-Multi-Device-Automated-Backup) |
 | Day 12 | Automated Hostname & Banner | - | - |
 | Day 13 | VLAN Creation Automation | - | - |
 | Day 14 | Interface Status Checker | - | - |
