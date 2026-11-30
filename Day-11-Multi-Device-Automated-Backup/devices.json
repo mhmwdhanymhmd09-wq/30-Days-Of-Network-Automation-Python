@@ -11,7 +11,7 @@
     "name": "sample-node-2",
     "host": "192.168.x.x",
     "port": 22,
-    "username": "kali",
+    "username": "uour user name",
     "password": "YOUR_PASSWORD_HERE",
     "command": "uname -a"
   }
