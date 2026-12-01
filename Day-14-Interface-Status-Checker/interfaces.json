@@ -1,0 +1,13 @@
+{
+  "target": {
+    "name": "kali-lab-node",
+    "host": "192.168.x.x",
+    "port": 22,
+    "username": "kali",
+    "password": "YOUR_PASSWORD_HERE"
+  },
+  "expected_interfaces": [
+    "eth0",
+    "lo"
+  ]
+}
