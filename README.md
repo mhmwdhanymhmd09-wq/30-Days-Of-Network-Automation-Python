@@ -26,9 +26,9 @@ A structured 30-day journey focusing on building network automation scripts, inf
 | Day 09 | Show Command Execution | Completed | [View](./Day-09-Show-Command-Execution) |
 | Day 10 | Single Device Backup Config | Completed | [View](./Day-10-Single-Device-Backup-Config) |
 | Day 11 | Multi-Device Automated Backup | Completed | [View](./Day-11-Multi-Device-Automated-Backup) |
-| Day 12 | Automated Hostname & Banner | - | - |
-| Day 13 | VLAN Creation Automation | - | - |
-| Day 14 | Interface Status Checker | - | - |
+| Day 12 | Automated Hostname & Banner | `Day-12-Automated-Hostname-Banner` | Completed |
+| Day 13 | VLAN Creation Automation | `Day-13-VLAN-Creation-Automation` | Completed |
+| Day 14 | Interface Status Checker | `Day-14-Interface-Status-Checker` | Completed |
 
 ---
 
